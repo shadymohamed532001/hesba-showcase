@@ -93,7 +93,7 @@ I designed and built Hesba: the Flutter app, the backend API, the database and t
 
 **Shady Mohamed**, Flutter Developer
 
-[LinkedIn](https://www.linkedin.com/in/shady-182311230) · [GitHub](https://github.com/shadymohamed532001)
+[LinkedIn](https://www.linkedin.com/in/shady-steha-182311230/) · [GitHub](https://github.com/shadymohamed532001)
 
 ---
 
